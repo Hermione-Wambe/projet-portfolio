@@ -1,0 +1,46 @@
+
+
+body{
+    background: linear-gradient(to bottom,rgb(249, 172, 172), white);
+    background-repeat: no-repeat;
+    /* pour eviter les repetition de couleur */
+    background-size: cover;
+    height: 300px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding-bottom: 30px;
+}
+nav div{
+    display: flex;
+    flex-direction: row;
+    margin-right: 30%;
+    gap: 25px;
+}
+nav img{
+    border: 1px solid red;
+    background-color: red;
+    border-radius: 5px;
+}
+.button{
+    border: 1px solid red;
+    border-radius: 2px;
+    color: red;
+    padding: 10px;
+
+}
+.image{
+    position: relative;
+    width: 900px;
+    height: 600px;
+    background-color:rgb(237, 167, 179);
+    clip-path: inset(0  0 50% 0);
+    border-radius: 500px;
+}

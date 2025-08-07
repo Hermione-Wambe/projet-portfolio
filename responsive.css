@@ -1,0 +1,45 @@
+
+nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding-bottom: 30px;
+}
+nav div{
+    display: flex;
+    flex-direction: row;
+    margin-right: 30%;
+    gap: 25px;
+}
+nav img{
+    border: 1px solid red;
+    background-color: red;
+    border-radius: 5px;
+}
+.button{
+    border: 1px solid red;
+    border-radius: 2px;
+    color: red;
+    padding: 10px;
+}
+
+
+@media screen and  (max-width:996px) {
+    
+   header nav{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+ }
+ header nav div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-left: 250px;
+ }
+
+}
